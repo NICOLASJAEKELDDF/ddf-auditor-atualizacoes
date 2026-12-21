@@ -1,0 +1,29 @@
+name: Publicar versao do DDF Auditor
+# Disparado quando o Claude envia uma versao ja assinada para um ramo envio/X.Y.Z.
+# Confere assinatura e hashes, cria a release vX.Y.Z e apaga o ramo temporario.
+on:
+  push:
+    branches: ['envio/**']
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+          fetch-depth: 1
+      - name: Montar e conferir os pacotes
+        run: python3 .github/publicar.py montar
+      - name: Criar a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/publicar.py release
+      - name: Apagar o envio temporario
+        if: success()
+        run: git push origin --delete "$GITHUB_REF_NAME"
