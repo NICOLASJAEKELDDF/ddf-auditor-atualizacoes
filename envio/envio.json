@@ -1,0 +1,34 @@
+{
+  "version": "1.8.44",
+  "notes": "Nova tela Convenções coletivas: sindicatos, patronais, data-base e empresas vinculadas",
+  "files": [
+    {
+      "name": "DDF_Auditor_Windows_1.8.44.zip",
+      "sha256": "8456ecc3ceb266f6056f3a4a52398aa9b4d2b03004524ab640f263ce08d5eef4",
+      "size": 194905372,
+      "parts": [
+        "DDF_Auditor_Windows_1.8.44.zip.parte00",
+        "DDF_Auditor_Windows_1.8.44.zip.parte01",
+        "DDF_Auditor_Windows_1.8.44.zip.parte02",
+        "DDF_Auditor_Windows_1.8.44.zip.parte03",
+        "DDF_Auditor_Windows_1.8.44.zip.parte04"
+      ]
+    },
+    {
+      "name": "DDF_Auditor_Atualizacao_1.8.44_de_1.8.43.zip",
+      "sha256": "28304ccad8ad5c181ef7a0a8eb16088eff7073c816e34ffab5463dd16649d713",
+      "size": 16802376,
+      "parts": [
+        "DDF_Auditor_Atualizacao_1.8.44_de_1.8.43.zip.parte00"
+      ]
+    },
+    {
+      "name": "ddf-signed.json",
+      "sha256": "fff4d0838ac0cc9685c50f2df6511e3a0fcedeaa0f540f51815866102664615d",
+      "size": 920,
+      "parts": [
+        "ddf-signed.json.parte00"
+      ]
+    }
+  ]
+}

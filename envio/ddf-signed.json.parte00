@@ -1,0 +1,27 @@
+{
+  "algorithm": "ECDSA-P256-SHA256",
+  "payload": {
+    "schema": 2,
+    "appId": "br.com.ddf.auditorfolha",
+    "platform": "win32-x64",
+    "version": "1.8.44",
+    "notes": "Nova tela Convenções coletivas: sindicatos, patronais, data-base e empresas vinculadas",
+    "publishedAt": "2026-12-30T18:34:08.383218+00:00",
+    "packages": [
+      {
+        "kind": "full",
+        "file": "DDF_Auditor_Windows_1.8.44.zip",
+        "size": 194905372,
+        "sha256": "8456ecc3ceb266f6056f3a4a52398aa9b4d2b03004524ab640f263ce08d5eef4"
+      },
+      {
+        "kind": "delta",
+        "baseVersion": "1.8.43",
+        "file": "DDF_Auditor_Atualizacao_1.8.44_de_1.8.43.zip",
+        "size": 16802376,
+        "sha256": "28304ccad8ad5c181ef7a0a8eb16088eff7073c816e34ffab5463dd16649d713"
+      }
+    ]
+  },
+  "signature": "MEUCIBxB0essotPDT6rwyE5sMp5VcPP0oqx8LJ928q8cgKF5AiEAzj6MrssOFqyfvmPw3OPwE41NqnQ9EDAdzcpe1QOY5Qg="
+}
